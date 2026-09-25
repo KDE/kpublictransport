@@ -304,7 +304,7 @@ Kirigami.ApplicationWindow {
                 manager: ptMgr
                 onLoadingChanged: {
                     if (!loading)
-                        view.model = jnyModel.data(jnyModel.index(0, 0), 256).sections;
+                        view.model = jnyModel.data(jnyModel.index(0, 0), 256)?.sections ?? null;
                 }
             }
             ListView {
@@ -318,7 +318,11 @@ Kirigami.ApplicationWindow {
                 QQC2.Label {
                     anchors.centerIn: parent
                     width: parent.width
-                    text: jnyModel.errorMessage
+                    text: {
+                        if (jnyModel.errorMessage !== "")
+                            return jnyModel.errorMessage
+                        return !jnyModel.loading && view.count === 0 ? "Not found." : "";
+                    }
                     color: Kirigami.Theme.negativeTextColor
                     wrapMode: Text.Wrap
                 }
