@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kpublictransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 16:33+0000\n"
-"PO-Revision-Date: 2026-06-08 12:48+0200\n"
+"PO-Revision-Date: 2026-11-24 09:57+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,12 +15,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: lib/backends/motis2parser.cpp:391
 #, kde-format
 msgid "The timetable is outdated since %1"
-msgstr ""
+msgstr "L'orario non è aggiornato dal %1"
 
 #: lib/datatypes/classutil.cpp:29
 #, kde-format
