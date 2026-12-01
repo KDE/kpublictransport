@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kpublictransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 16:33+0000\n"
-"PO-Revision-Date: 2026-06-08 10:47+0200\n"
+"PO-Revision-Date: 2026-11-27 11:03+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -12,12 +12,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: lib/backends/motis2parser.cpp:391
 #, kde-format
 msgid "The timetable is outdated since %1"
-msgstr ""
+msgstr "Le calendrier est obsolète depuis %1."
 
 #: lib/datatypes/classutil.cpp:29
 #, kde-format
@@ -376,8 +376,8 @@ msgstr "Actuellement indisponible"
 msgctxt "bike/wheelchair spaces on a train/bus"
 msgid "One space"
 msgid_plural "%1 spaces"
-msgstr[0] "Un emplacement"
-msgstr[1] "%1 emplacements"
+msgstr[0] "Un espace"
+msgstr[1] "%1 espaces"
 
 #: quick/FeatureIcon.qml:58
 #, kde-format
@@ -394,8 +394,8 @@ msgstr "%1 (Indisponible)"
 msgctxt "bike/wheelchair spaces on a train/bus"
 msgid "%2 (one space)"
 msgid_plural "%2 (%1 spaces)"
-msgstr[0] "%2 (Un emplacement)"
-msgstr[1] "%2 (%1 emplacements)"
+msgstr[0] "%2 (Un espace)"
+msgstr[1] "%2 (%1 espaces)"
 
 #: quick/OccupancyIndicator.qml:39
 #, kde-format
