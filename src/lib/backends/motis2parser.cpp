@@ -214,10 +214,20 @@ Stopover Motis2Parser::parsePlace(const QJsonObject &obj, bool hasRealTime) cons
     s.setScheduledPlatform(obj.value("scheduledTrack"_L1).toString());
     s.setScheduledDepartureTime(parseTime(obj.value("scheduledDeparture"_L1)));
     s.setScheduledArrivalTime(parseTime(obj.value("scheduledArrival"_L1)));
+
     if (hasRealTime) {
         s.setExpectedPlatform(obj.value("track"_L1).toString());
-        s.setExpectedDepartureTime(parseTime(obj.value("departure"_L1)));
-        s.setExpectedArrivalTime(parseTime(obj.value("arrival"_L1)));
+
+        const auto arrivalReason = obj.value(u"arrivalTimestampReason").toStringView();
+        const auto departureReason = obj.value(u"departureTimestampReason").toStringView();
+
+        if (arrivalReason != u"NO_RT_DATA" && arrivalReason != u"INCONSISTENT_RT") {
+            s.setExpectedArrivalTime(parseTime(obj.value("arrival"_L1)));
+        }
+
+        if (departureReason != u"NO_RT_DATA" && departureReason != u"INCONSISTENT_RT") {
+            s.setExpectedDepartureTime(parseTime(obj.value("departure"_L1)));
+        }
     }
 
     if (obj.value("cancelled"_L1).toBool()) {
