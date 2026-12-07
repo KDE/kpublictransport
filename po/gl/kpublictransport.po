@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpublictransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 16:33+0000\n"
+"POT-Creation-Date: 2026-12-05 21:51+0000\n"
 "PO-Revision-Date: 2025-06-19 10:10+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.2\n"
 
-#: lib/backends/motis2parser.cpp:391
+#: lib/backends/motis2parser.cpp:401
 #, kde-format
 msgid "The timetable is outdated since %1"
 msgstr ""
