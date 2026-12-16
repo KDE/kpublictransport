@@ -6,6 +6,7 @@
     { "ssid": "Amtrak_WiFi", "id": "icomera-omboard" },
     { "ssid": "Cathay Pacific", "id": "panasonic-inflight-v2" },
     { "ssid": "CDWiFi", "id": "ceskedrahy" },
+    { "ssid": "CEAIR-WIFI", "id": "panasonic-inflight-v2" },
     { "ssid": "EurostarTrainsWiFi", "id": "icomera-omboard" },
     { "ssid": "FlixBus", "id": "flixbus" },
     { "ssid": "FlixBus Wi-Fi", "id": "flixbus" },
