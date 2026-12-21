@@ -415,6 +415,12 @@ Journey Motis2Parser::parseItinerary(const QJsonObject &itinerary) const
             s.setExpectedArrivalTime(parseTime(leg.value("endTime"_L1)));
         }
 
+        if (leg.value("cancelled"_L1).toBool()) {
+            s.setDisruptionEffect(Disruption::NoService);
+        }
+
+        parseAlerts(s, leg.value("alerts"_L1).toArray(), s.scheduledDepartureTime(), s.scheduledArrivalTime());
+
         if (s.mode() == JourneySection::PublicTransport) {
             s.setIdentifier(m_locIdentifierType, leg.value("tripId"_L1).toString());
             const auto [route, bookingUrl] = parseRoute(leg);
@@ -429,12 +435,6 @@ Journey Motis2Parser::parseItinerary(const QJsonObject &itinerary) const
                 stops.push_back(parsePlace(intermediateStop, hasRealTime));
             }
             s.setIntermediateStops(std::move(stops));
-
-            if (leg.value("cancelled"_L1).toBool()) {
-                s.setDisruptionEffect(Disruption::NoService);
-            }
-
-            parseAlerts(s, leg.value("alerts"_L1).toArray(), s.scheduledDepartureTime(), s.scheduledArrivalTime());
         } else if (s.mode() == JourneySection::IndividualTransport) {
             IndividualTransport iv;
             iv.setMode((*it).ivMode);
