@@ -343,10 +343,14 @@ std::vector<Journey> Motis2Parser::parseItineraries(const QByteArray &data)
     std::vector<Journey> result;
     result.reserve(itineraries.size() + directs.size());
     for (const auto &itineraryV : itineraries) {
-        result.push_back(parseItinerary(itineraryV.toObject()));
+        if (auto i = parseItinerary(itineraryV.toObject()); i) {
+            result.push_back(std::move(*i));
+        }
     }
     for (const auto &directV : directs) {
-        result.push_back(parseItinerary(directV.toObject()));
+        if (auto i = parseItinerary(directV.toObject()); i) {
+            result.push_back(std::move(*i));
+        }
     }
 
     parseCursors(content);
@@ -361,7 +365,7 @@ struct {
     { "ELEVATOR", PathSection::Elevator },
 };
 
-Journey Motis2Parser::parseItinerary(const QJsonObject &itinerary) const
+std::optional<Journey> Motis2Parser::parseItinerary(const QJsonObject &itinerary) const
 {
     const auto legs = itinerary.value("legs"_L1).toArray();
     std::vector<JourneySection> sections;
@@ -463,6 +467,12 @@ Journey Motis2Parser::parseItinerary(const QJsonObject &itinerary) const
 #endif
 
             s.setRentalVehicle(rv);
+        }
+
+        // detect refresh matching failures
+        // those have no dedicated marker, but two specific error messages in alerts on cancelled legs
+        if (s.disruptionEffect() == Disruption::NoService && (s.notes().contains("no matching route is found"_L1) || s.notes().contains("adjacent transit leg couldn't be reconstructed"_L1))) {
+            return {};
         }
 
         if (const auto legGeoArray = leg.value("steps"_L1).toArray(); !legGeoArray.empty()) {

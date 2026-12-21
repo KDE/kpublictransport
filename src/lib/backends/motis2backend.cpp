@@ -429,10 +429,10 @@ bool Motis2Backend::queryTrip(const TripRequest &req, TripReply *reply, QNetwork
 
         Motis2Parser p(m_locationIdentifierType);
         auto result = p.parseItinerary(QJsonDocument::fromJson(data).object());
-        if (result.sections().size() != 1 || result.sections()[0].mode() != JourneySection::PublicTransport) {
+        if (!result || (*result).sections().size() != 1 || (*result).sections()[0].mode() != JourneySection::PublicTransport) {
             addError(reply, Reply::NotFoundError, {});
         } else {
-            addResult(reply, this, JourneySection(result.sections()[0]));
+            addResult(reply, this, JourneySection((*result).sections()[0]));
         }
     });
     return true;

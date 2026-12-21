@@ -213,9 +213,32 @@ private Q_SLOTS:
 
         Motis2Parser p(u"motis"_s);
         const auto result = p.parseItinerary(QJsonDocument::fromJson(Test::readFile(inFileName)).object());
-        const auto resultJson = Journey::toJson(result);
+        QVERIFY(result);
+        const auto resultJson = Journey::toJson(*result);
         const auto resultRef = QJsonDocument::fromJson(Test::readFile(outFileName)).object();
         QVERIFY(!resultJson.isEmpty());
+        QVERIFY(Test::compareJson(outFileName, resultJson, resultRef));
+    }
+
+    static void testParseJourneyRefresh_data()
+    {
+        QTest::addColumn<QString>("inFileName");
+        QTest::addColumn<QString>("outFileName");
+
+        QTest::newRow("failure")
+            << QStringLiteral(SOURCE_DIR "/data/motis2/refresh-failure.in.json")
+            << QStringLiteral(SOURCE_DIR "/data/motis2/refresh-failure.out.json");
+    }
+
+    static void testParseJourneyRefresh()
+    {
+        QFETCH(QString, inFileName);
+        QFETCH(QString, outFileName);
+
+        Motis2Parser p(u"motis"_s);
+        const auto result = p.parseItinerary(QJsonDocument::fromJson(Test::readFile(inFileName)).object());
+        const auto resultJson = result ? Journey::toJson(*result) : QJsonObject();
+        const auto resultRef = QJsonDocument::fromJson(Test::readFile(outFileName)).object();
         QVERIFY(Test::compareJson(outFileName, resultJson, resultRef));
     }
 };
