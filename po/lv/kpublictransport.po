@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kpublictransport package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kpublictransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 21:51+0000\n"
-"PO-Revision-Date: 2025-08-22 13:59+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: lib/backends/motis2parser.cpp:401
 #, kde-format
 msgid "The timetable is outdated since %1"
-msgstr ""
+msgstr "Saraksts ir novecojis kopš %1"
 
 #: lib/datatypes/classutil.cpp:29
 #, kde-format
@@ -57,7 +58,7 @@ msgstr "Bistro vai restorāns"
 #, kde-format
 msgctxt "train coach feature"
 msgid "Toddler area"
-msgstr "Zīdaiņu zona"
+msgstr "Mazu bērnu zona"
 
 #: lib/datatypes/feature.cpp:58
 #, kde-format
@@ -69,7 +70,7 @@ msgstr "Ģimeņu zona"
 #, kde-format
 msgctxt "train coach feature"
 msgid "Wheelchair accessible"
-msgstr "Piekļūstams ratiņkrēslā"
+msgstr "Pieejams ratiņkrēslā"
 
 #: lib/datatypes/feature.cpp:62
 #, kde-format
@@ -99,7 +100,7 @@ msgstr "Labierīcības"
 #, kde-format
 msgctxt "train coach feature"
 msgid "Wheelchair accessible toilet"
-msgstr "Ar ratiņkrēslu piekļūstamas labierīcības"
+msgstr "Ratiņkrēslā pieejamas labierīcības"
 
 #: lib/datatypes/feature.cpp:72
 #, kde-format
@@ -123,13 +124,13 @@ msgstr "Elektrības kontaktligzdas"
 #, kde-format
 msgctxt "train coach feature"
 msgid "Sleeper Compartment"
-msgstr ""
+msgstr "Guļamkupeja"
 
 #: lib/datatypes/individualtransport.cpp:73
 #, kde-format
 msgctxt "mode of individual transport"
 msgid "Bike"
-msgstr "Divritenis"
+msgstr "Velosipēds"
 
 #: lib/datatypes/individualtransport.cpp:75
 #, kde-format
@@ -141,7 +142,7 @@ msgstr "Automobilis"
 #, kde-format
 msgctxt "mode of individual transport"
 msgid "Walk"
-msgstr "Iet"
+msgstr "Kājām"
 
 #: lib/datatypes/journey.cpp:566
 #, kde-format
@@ -152,79 +153,79 @@ msgstr "Gaidīt"
 #, kde-format
 msgctxt "train platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. ceļš"
 
 #: lib/datatypes/platform.cpp:112
 #, kde-format
 msgctxt "abbreviated train platform"
 msgid "Pl. %1"
-msgstr ""
+msgstr "%1. c."
 
 #: lib/datatypes/platform.cpp:116
 #, kde-format
 msgctxt "bus platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. platforma"
 
 #: lib/datatypes/platform.cpp:116
 #, kde-format
 msgctxt "abbreviated bus platform"
 msgid "Pl. %1"
-msgstr ""
+msgstr "%1. pl."
 
 #: lib/datatypes/platform.cpp:119
 #, kde-format
 msgctxt "boat/ferry pier/terminal"
 msgid "Pier %1"
-msgstr ""
+msgstr "%1. piestātne"
 
 #: lib/datatypes/platform.cpp:119
 #, kde-format
 msgctxt "abbreviated boat/ferry pier/terminal"
 msgid "Pier %1"
-msgstr ""
+msgstr "%1. piest."
 
 #: lib/datatypes/platform.cpp:121
 #, kde-format
 msgctxt "airport gate"
 msgid "Gate %1"
-msgstr ""
+msgstr "%1. izeja"
 
 #: lib/datatypes/platform.cpp:121
 #, kde-format
 msgctxt "abbreviated airport gate"
 msgid "Gate %1"
-msgstr ""
+msgstr "%1. izeja"
 
 #: lib/datatypes/platform.cpp:143
 #, kde-format
 msgctxt "train platform"
 msgid "Platform"
-msgstr ""
+msgstr "Ceļš"
 
 #: lib/datatypes/platform.cpp:147
 #, kde-format
 msgctxt "bus platform"
 msgid "Platform"
-msgstr ""
+msgstr "Platforma"
 
 #: lib/datatypes/platform.cpp:150
 #, kde-format
 msgctxt "boat/ferry pier/terminal"
 msgid "Pier"
-msgstr ""
+msgstr "Piestātne"
 
 #: lib/datatypes/platform.cpp:152
 #, kde-format
 msgctxt "airport gate"
 msgid "Gate"
-msgstr ""
+msgstr "Izeja"
 
 #: lib/datatypes/rentalvehicle.cpp:181
 #, kde-format
 msgctxt "rental vehicle type"
 msgid "Rented bike"
-msgstr "Nomāts divritenis"
+msgstr "Nomāts velosipēds"
 
 #: lib/datatypes/rentalvehicle.cpp:183
 #, kde-format
@@ -236,7 +237,7 @@ msgstr "Nomāts mopēds"
 #, kde-format
 msgctxt "rental vehicle type"
 msgid "Rented kick scooter"
-msgstr "Nomāts skūteris"
+msgstr "Nomāts skrejritenis"
 
 #: lib/datatypes/rentalvehicle.cpp:187
 #, kde-format
@@ -245,20 +246,16 @@ msgid "Rented car"
 msgstr "Nomāts automobilis"
 
 #: lib/datatypes/rentalvehicle.cpp:189
-#, fuzzy, kde-format
-#| msgctxt "rental vehicle type"
-#| msgid "Rented bike"
+#, kde-format
 msgctxt "rental vehicle type"
 msgid "Rented cargo bike"
-msgstr "Nomāts divritenis"
+msgstr "Nomāts kravas velosipēds"
 
 #: lib/datatypes/rentalvehicle.cpp:192
-#, fuzzy, kde-format
-#| msgctxt "rental vehicle type"
-#| msgid "Rented bike"
+#, kde-format
 msgctxt "rental vehicle type"
 msgid "Rented vehicle"
-msgstr "Nomāts divritenis"
+msgstr "Nomāts transportlīdzeklis"
 
 #: lib/datatypes/vehicle.cpp:79
 #, kde-format
@@ -270,7 +267,7 @@ msgstr "Guļamvagons"
 #, kde-format
 msgctxt "train coach type"
 msgid "Couchette car"
-msgstr "Kupeju vagons"
+msgstr "Kušetes vagons"
 
 #: lib/datatypes/vehicle.cpp:83
 #, kde-format
@@ -282,7 +279,7 @@ msgstr "Restorāna vagons"
 #, kde-format
 msgctxt "train coach type"
 msgid "Car transport car"
-msgstr "Automobiļa pārvadāšanas vagons"
+msgstr "Automobiļu pārvadāšanas vagons"
 
 #: lib/models/backendmodel.cpp:103 quick/BackendPage.qml:146
 #, kde-format
@@ -292,7 +289,7 @@ msgstr "Eiropas Savienība"
 #: lib/models/backendmodel.cpp:106 quick/BackendPage.qml:148
 #, kde-format
 msgid "Kosovo"
-msgstr ""
+msgstr "Kosova"
 
 #: quick/BackendPage.qml:24
 #, kde-format
@@ -302,22 +299,22 @@ msgstr "Pārbaudīt atjauninājumus"
 #: quick/BackendPage.qml:38
 #, kde-format
 msgid "Already up to date."
-msgstr "Jau atjaunināts."
+msgstr "Jau ir atjaunināts."
 
 #: quick/BackendPage.qml:41
 #, kde-format
 msgid "Update successful."
-msgstr "Atjaunināšana izdevusies."
+msgstr "Atjaunināšana izdevās."
 
 #: quick/BackendPage.qml:47
 #, kde-format
 msgid "Update failed."
-msgstr "Atjaunināšana nav izdevusies."
+msgstr "Atjaunināšana neizdevās."
 
 #: quick/BackendPage.qml:53
 #, kde-format
 msgid "Public Transport Information Sources"
-msgstr "Publiskie transporta informācijas avoti"
+msgstr "Sabiedriskā transporta informācijas avoti"
 
 #: quick/BackendPage.qml:130 quick/BackendPage.qml:144
 #, kde-format
@@ -332,7 +329,7 @@ msgstr "🇪🇺 Eiropas Savienība"
 #: quick/BackendPage.qml:134
 #, kde-format
 msgid "🇽🇰 Kosovo"
-msgstr ""
+msgstr "🇽🇰 Kosova"
 
 #: quick/BackendPage.qml:137
 #, kde-format
@@ -350,13 +347,13 @@ msgstr "Atcelts"
 #, kde-format
 msgctxt "duration of the delay"
 msgid "Delayed %1"
-msgstr "Kavējas  par%1"
+msgstr "Kavējas par %1"
 
 #: quick/ExpectedTimeLabel.qml:40
 #, kde-format
 msgctxt "earlier arrival/departure"
 msgid "%1 earlier"
-msgstr "Agrāks par %1"
+msgstr "Par %1 agrāk"
 
 #: quick/ExpectedTimeLabel.qml:42
 #, kde-format
@@ -434,49 +431,49 @@ msgstr "Pilns"
 #: quick/private/CountryComboBox.qml:45
 #, kde-format
 msgid "Select country"
-msgstr "Norādiet valsti"
+msgstr "Atlasiet valsti"
 
 #: quick/private/CurrentLocationDelegate.qml:43
 #, kde-format
 msgid "Current Location"
-msgstr ""
+msgstr "Pašreizējā atrašanās vieta"
 
 #: quick/private/CurrentLocationDelegate.qml:100
 #, kde-format
 msgid "Determining Location…"
-msgstr ""
+msgstr "Nosaka atrašanās vietu…"
 
 #: quick/private/CurrentLocationDelegate.qml:102
 #, kde-format
 msgid "Waiting for more accurate location…"
-msgstr ""
+msgstr "Gaida precīzāku atrašanās vietu…"
 
 #: quick/private/CurrentLocationDelegate.qml:105
 #, kde-format
 msgid "Looking up address…"
-msgstr ""
+msgstr "Uzmeklē adresi…"
 
 #: quick/private/CurrentLocationDelegate.qml:174
 #, kde-format
 msgid "Failed to determine accurate enough location."
-msgstr ""
+msgstr "Neizdevās noteikt pietiekami precīzu atrašanās vietu."
 
 #: quick/private/CurrentLocationDelegate.qml:176
 #, kde-format
 msgid "Failed to determine location."
-msgstr ""
+msgstr "Neizdevās noteikt atrašanās vietu."
 
 #: quick/StopoverFormDelegate.qml:98
 #, kde-format
 msgctxt "departure stop"
 msgid "From %1"
-msgstr ""
+msgstr "No %1"
 
 #: quick/StopoverFormDelegate.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Show More…"
-msgstr ""
+msgstr "Rādīt vairāk…"
 
 #: quick/StopoverInformationView.qml:43
 #, kde-format
@@ -527,19 +524,19 @@ msgstr "Notīrīt vēsturi"
 #, kde-format
 msgctxt "@action"
 msgid "Sort by name"
-msgstr "Kārtot pēc vārda"
+msgstr "Kārtot pēc nosaukuma"
 
 #: quick/StopPickerPage.qml:89
 #, kde-format
 msgctxt "@action"
 msgid "Most recently used"
-msgstr "Nesen lietotie"
+msgstr "Visnesenāk lietotās"
 
 #: quick/StopPickerPage.qml:96
 #, kde-format
 msgctxt "@action"
 msgid "Most often used"
-msgstr "Biežāk lietotie"
+msgstr "Visbiežāk lietotās"
 
 #: quick/StopPickerPage.qml:204
 #, kde-format
