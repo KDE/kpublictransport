@@ -6,6 +6,8 @@
 #ifndef KPUBLICTRANSPORT_STANDARDPATHS_P_H
 #define KPUBLICTRANSPORT_STANDARDPATHS_P_H
 
+#include "kpublictransport_export.h"
+
 #include <QStringList>
 
 class QString;
@@ -16,7 +18,7 @@ namespace StandardPaths {
 /** All folders to search for data files, in the correct order. */
 [[nodiscard]] QStringList dataSearchPaths();
 /** Locate a specific data file in any of the search paths. */
-[[nodiscard]] QString locateFile(const QString &name);
+[[nodiscard]] KPUBLICTRANSPORT_EXPORT QString locateFile(const QString &name);
 }
 }
 

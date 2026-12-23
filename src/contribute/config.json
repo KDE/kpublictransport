@@ -1,0 +1,12 @@
+{
+    "backends": [
+        {
+            "type": "Transitous",
+            "config": {
+                "url": "https://crowdsourcing.transitous.org",
+                "identifierType": "transitous",
+                "backendId": "un_transitous"
+            }
+        }
+    ]
+}

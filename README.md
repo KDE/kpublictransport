@@ -10,6 +10,7 @@ This includes:
 * Information about rental vehicle positions and availability, such as shared bikes or scooters.
 * Realtime information about the operational status of elevators or escalators.
 * Unified access to onboard API on trains for obtaining the current position and journey.
+* A separate library for crowd-sourced contributions to public transport (realtime) data.
 
 !! Before using this, please read the license compliance and attribution section below !!
 

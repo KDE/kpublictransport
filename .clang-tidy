@@ -29,7 +29,8 @@ Checks: >
     -readability-magic-numbers,
     -readability-named-parameter,
     -readability-qualified-auto,
-    -readability-uppercase-literal-suffix
+    -readability-uppercase-literal-suffix,
+    -readability-trailing-comma
 
 FormatStyle:     none
 CheckOptions:
