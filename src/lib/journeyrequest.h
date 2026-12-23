@@ -80,7 +80,7 @@ class KPUBLICTRANSPORT_EXPORT JourneyRequest
 public:
     enum DateTimeMode {
         Arrival, ///< dateTime() represents the desired arriva time.
-        Departure ///< dateTime() represents the desired departure time.
+        Departure, ///< dateTime() represents the desired departure time.
     };
     Q_ENUM(DateTimeMode)
     /** Controls whether to search for journeys starting or ending at the given time. */
@@ -173,9 +173,16 @@ public:
     /** Returns the requested journey id for a given identifier type.
      *  This is set when updating an existing journey, for backends supporting
      *  journey refreshing without expensive routing.
-     *  @since 25.12
+     *  @since 26.12
      */
     [[nodiscard]] QString identifier(QAnyStringView identifierType) const;
+
+    /** Returns whether there's any journey id set at all.
+     *  This is useful to check whether this request if for a new  journey
+     *  or for refreshing a previously queried one.
+     *  @since 27.04
+     */
+    [[nodiscard]] bool hasIdentifiers() const;
 
     /** Unique string representation used for caching results. */
     [[nodiscard]] QString cacheKey() const;

@@ -309,6 +309,11 @@ QString JourneyRequest::identifier(QAnyStringView identifierType) const
     return d->ids.identifier(identifierType);
 }
 
+bool JourneyRequest::hasIdentifiers() const
+{
+    return !d->ids.isEmpty();
+}
+
 QString JourneyRequest::cacheKey() const
 {
     QCryptographicHash hash(QCryptographicHash::Sha1);
