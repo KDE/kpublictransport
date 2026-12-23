@@ -6,12 +6,14 @@
 #ifndef KPUBLICTRANSPORT_USERAGENT_P_H
 #define KPUBLICTRANSPORT_USERAGENT_P_H
 
+#include "kpublictransport_export.h"
+
 class QString;
 
 namespace KPublicTransport {
 namespace Http {
 /** User-Agent string. */
-[[nodiscard]] QString userAgent();
+[[nodiscard]] KPUBLICTRANSPORT_EXPORT  QString userAgent();
 }
 }
 
