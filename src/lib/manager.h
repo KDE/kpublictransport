@@ -71,6 +71,7 @@ public:
      *  Ownership is not transferred.
      */
     void setNetworkAccessManager(QNetworkAccessManager *nam);
+    [[nodiscard]] QNetworkAccessManager* networkAccessManager() const;
 
     /** Returns whether access to insecure backends is allowed. */
     [[nodiscard]] bool allowInsecureBackends() const;
