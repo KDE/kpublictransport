@@ -545,6 +545,11 @@ Manager::Manager(QObject *parent)
 
 Manager::~Manager() = default;
 
+QNetworkAccessManager* Manager::networkAccessManager() const
+{
+    return d->nam();
+}
+
 void Manager::setNetworkAccessManager(QNetworkAccessManager *nam)
 {
     if (d->m_nam == nam) {
