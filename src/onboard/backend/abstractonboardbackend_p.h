@@ -8,6 +8,8 @@
 
 #include <QObject>
 
+#include "kpublictransportonboard_export.h"
+
 class QNetworkAccessManager;
 
 namespace KPublicTransport {
@@ -15,7 +17,7 @@ class Journey;
 class PositionData;
 
 /** Base class for backends interacting with the onboard API endpoints. */
-class AbstractOnboardBackend : public QObject
+class KPUBLICTRANSPORTONBOARD_EXPORT AbstractOnboardBackend : public QObject
 {
     Q_OBJECT
 public:
