@@ -21,7 +21,7 @@ public:
     JourneySection journeySection;
     Stopover stopover;
     QStringList backendIds;
-    bool downloadAssets;
+    bool downloadAssets = false;
 };
 }
 
