@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i och omkring Boston, Massachusetts, USA.",
         "Description[tr]": "ABD, Massachusetts, Boston içi ve çevresi toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Бостоні і околицях, Массачусетс, США.",
+        "Description[uz]": "AQŞning Massaçusets ştatidagi Boston şahri va uning atrofidagi jamoat transporti.",
         "Description[zh_CN]": "美国马萨诸塞州波士顿及其周边地区的公共交通。",
         "Description[zh_TW]": "Boston, Massachusetts, US 及其週邊的公共運輸。",
         "Name": "Massachusetts Bay Transportation Authority (MBTA)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Massachusetts Bay Transportation Authority (MBTA)",
         "Name[sv]": "Massachusetts Bay Transportation Authority (MBTA)",
         "Name[tr]": "Massachusetts Bay Transportation Authority (MBTA)",
-        "Name[uk]": "Транспортна адміністрація затоки Массачусетс (MBTA)"
+        "Name[uk]": "Транспортна адміністрація затоки Массачусетс (MBTA)",
+        "Name[uz]": "Massachusetts Bay Transportation Authority (MBTA)"
     },
     "coverage": {
         "anyCoverage": {

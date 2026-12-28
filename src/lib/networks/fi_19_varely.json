@@ -28,6 +28,7 @@
         "Description[sv]": "Kollektivtrafik i sydvästra Finland.",
         "Description[tr]": "Güneybatı Finlandiya’da toplu taşıma.",
         "Description[uk]": "Громадський транспорт у південно-західній Фінляндії.",
+        "Description[uz]": "Janubi-ğarbiy Finlyandiyadagi jamoat transporti.",
         "Name": "Varsinais-Suomen ELY",
         "Name[ar]": "فارسينايس-سومان إي إل واي",
         "Name[ca@valencia]": "Varsinais-Suomen ELY",
@@ -53,7 +54,8 @@
         "Name[sl]": "Varsinais-Suomen ELY",
         "Name[sv]": "Varsinais-Suomen ELY",
         "Name[tr]": "Varsinais-Suomen ELY",
-        "Name[uk]": "Varsinais-Suomen ELY"
+        "Name[uk]": "Varsinais-Suomen ELY",
+        "Name[uz]": "Varsinais-Suomen ELY"
     },
     "attribution": {
         "homepage": "https://digitransit.fi/",

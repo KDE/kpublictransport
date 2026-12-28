@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Tunisien.",
         "Description[tr]": "Tunus toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Тунісі.",
+        "Description[uz]": "Tunisdagi jamoat transporti.",
         "Description[zh_CN]": "突尼斯的公共交通。",
         "Description[zh_TW]": "突尼西亞的公共運輸。",
         "Name": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)",
         "Name[sv]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)",
         "Name[tr]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)",
-        "Name[uk]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)"
+        "Name[uk]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)",
+        "Name[uz]": "Société Nationale des Chemins de Fer Tunisiens (SNCFT)"
     },
     "coverage": {
         "anyCoverage": {

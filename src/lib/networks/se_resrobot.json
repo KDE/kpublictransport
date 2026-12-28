@@ -33,6 +33,7 @@
         "Description[sv]": "Information om kollektivtrafik i Sverige.",
         "Description[tr]": "İsveç için toplu taşıma bilgisi.",
         "Description[uk]": "Дані щодо громадського транспорту у Швеції.",
+        "Description[uz]": "Şvetsiya uçun jamoat transporti maʼlumotlari.",
         "Description[zh_CN]": "瑞典的公交信息。",
         "Description[zh_TW]": "瑞典的公共運輸資訊。",
         "Name": "Resrobot",
@@ -66,7 +67,8 @@
         "Name[sl]": "Resrobot",
         "Name[sv]": "Resrobot",
         "Name[tr]": "Resrobot",
-        "Name[uk]": "Resrobot"
+        "Name[uk]": "Resrobot",
+        "Name[uz]": "Resrobot"
     },
     "coverage": {
         "regularCoverage": {

@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Rhineland-Palatinate, Tyskland.",
         "Description[tr]": "Almanya, Rhineland-Palatine için toplu taşıma.",
         "Description[uk]": "Громадський транспорт у регіоні Рейнланд-Пфальц, Німеччина.",
+        "Description[uz]": "Germaniyaning Reynland-Pfals yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国莱茵兰-普法尔茨的公共交通。",
         "Description[zh_TW]": "德國萊茵-法爾茲邦的公共運輸。",
         "Name": "moveRLP",
@@ -57,7 +58,8 @@
         "Name[sl]": "moveRLP",
         "Name[sv]": "moveRLP",
         "Name[tr]": "moveRLP",
-        "Name[uk]": "moveRLP"
+        "Name[uk]": "moveRLP",
+        "Name[uz]": "moveRLP"
     },
     "coverage": {
         "realtimeCoverage": {

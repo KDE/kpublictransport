@@ -33,6 +33,7 @@
         "Description[sv]": "Information om kollektivtrafik i Storbritannien.",
         "Description[tr]": "BK toplu taşıma bilgisi.",
         "Description[uk]": "Дані щодо громадського транспорту у Великій Британії.",
+        "Description[uz]": "Buyuk Britaniya jamoat transporti maʼlumotlari.",
         "Description[zh_CN]": "英国公交信息。",
         "Description[zh_TW]": "英國公共運輸資訊。",
         "Name": "Traveline",
@@ -66,7 +67,8 @@
         "Name[sl]": "Traveline",
         "Name[sv]": "Traveline",
         "Name[tr]": "Traveline",
-        "Name[uk]": "Traveline"
+        "Name[uk]": "Traveline",
+        "Name[uz]": "Traveline"
     },
     "coverage": {
         "realtimeCoverage": {

@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Chicago, Illinois, Förenta staterna.",
         "Description[tr]": "ABD, Illinois, Şikago içi ve çevresi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Чикаго і околицях, Іллінойс, США.",
+        "Description[uz]": "AQŞning Illinoys ştatidagi Çikago şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "美国伊利诺伊州芝加哥及其周边地区的公共交通。",
         "Description[zh_TW]": "美國伊利諾州芝加哥及其週邊的區域運輸。",
         "Name": "Regional Transport Authority Chicago",
@@ -67,6 +68,7 @@
         "Name[sv]": "Regionala transportmyndigheten Chicago",
         "Name[tr]": "Şikago Bölgesel Taşıma Merci",
         "Name[uk]": "Регіональна транспортна служба Чикаго",
+        "Name[uz]": "Regional Transport Authority Chicago",
         "Name[zh_TW]": "芝加哥地區運輸管理局"
     },
     "coverage": {

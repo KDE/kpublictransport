@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i och omkring Austin, Texas, USA.",
         "Description[tr]": "ABD, Texas, Austin içi ve çevresi toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Остіні і околицях, Техас, США.",
+        "Description[uz]": "AQŞning Texas ştatidagi Ostin şahri va uning atrofidagi jamoat transporti.",
         "Description[zh_CN]": "美国德克萨斯州奥斯汀及其周边地区的公共交通。",
         "Description[zh_TW]": "Austin, Texas, US 及其週邊的公共運輸。",
         "Name": "Capital Metropolitan Transportation Authority (CMTA)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Capital Metropolitan Transportation Authority (CMTA)",
         "Name[sv]": "Capital Metropolitan Transportation Authority (CMTA)",
         "Name[tr]": "Capital Metropolitan Transportation Authority (CMTA)",
-        "Name[uk]": "Столична транспортна адміністрація (CMTA)"
+        "Name[uk]": "Столична транспортна адміністрація (CMTA)",
+        "Name[uz]": "Capital Metropolitan Transportation Authority (CMTA)"
     },
     "attribution": {
         "homepage": "https://www.capmetro.org/",

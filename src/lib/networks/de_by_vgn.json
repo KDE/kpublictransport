@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Nuremberg, Tyskland.",
         "Description[tr]": "Almanya, Nürnberg içi ve çevresi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Нюрнберзі та околицях, Німеччина.",
+        "Description[uz]": "Germaniyaning Nyurnberg şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "德国纽伦堡及其周边地区的公共交通。",
         "Description[zh_TW]": "德國紐倫堡及其週邊的區域運輸。",
         "Name": "Verkehrsverbund Großraum Nürnberg (VGN)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsverbund Großraum Nürnberg (VGN)",
         "Name[sv]": "Verkehrsverbund Großraum Nürnberg (VGN)",
         "Name[tr]": "Verkehrsverbund Großraum Nürnberg (VGN)",
-        "Name[uk]": "Verkehrsverbund Großraum Nürnberg (VGN)"
+        "Name[uk]": "Verkehrsverbund Großraum Nürnberg (VGN)",
+        "Name[uz]": "Verkehrsverbund Großraum Nürnberg (VGN)"
     },
     "coverage": {
         "realtimeCoverage": {

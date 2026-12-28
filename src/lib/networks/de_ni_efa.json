@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Niedersachsen, Tyskland.",
         "Description[tr]": "Almanya, Aşağı Saksonya için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у Нижній Саксонії, Німеччина.",
+        "Description[uz]": "Germaniyaning Quyi Saksoniya yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国下萨克森的公共交通。",
         "Description[zh_TW]": "德國下薩克森邦的公共運輸。",
         "Name": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen",
@@ -66,7 +67,8 @@
         "Name[sl]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen",
         "Name[sv]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen",
         "Name[tr]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen",
-        "Name[uk]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen"
+        "Name[uk]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen",
+        "Name[uz]": "Elektronische Fahrplanauskunft für Niedersachsen und Bremen"
     },
     "coverage": {
         "anyCoverage": {

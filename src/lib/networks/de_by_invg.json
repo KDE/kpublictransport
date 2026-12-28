@@ -32,6 +32,7 @@
         "Description[sv]": "Lokala transporter i och omkring Ingolstadt, Tyskland.",
         "Description[tr]": "Almanya, Ingolstadt içi ve çevresi yerel taşıma.",
         "Description[uk]": "Місцевий транспорту Інгольштадті і околицях, Німеччина.",
+        "Description[uz]": "Germaniyaning Ingolştadt şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "德国英戈尔施塔特及其周边地区的公共交通。",
         "Description[zh_TW]": "德國因哥斯塔特及其週邊的區域運輸。",
         "Name": "Ingolstädter Verkehrsgesellschaft (INVG)",
@@ -64,7 +65,8 @@
         "Name[sl]": "Ingolstädter Verkehrsgesellschaft (INVG)",
         "Name[sv]": "Ingolstädter Verkehrsgesellschaft (INVG)",
         "Name[tr]": "Ingolstädter Verkehrsgesellschaft (INVG)",
-        "Name[uk]": "Ingolstädter Verkehrsgesellschaft (INVG)"
+        "Name[uk]": "Ingolstädter Verkehrsgesellschaft (INVG)",
+        "Name[uz]": "Ingolstädter Verkehrsgesellschaft (INVG)"
     },
     "attribution": {
         "homepage": "https://www.invg.de/",

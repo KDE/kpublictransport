@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Luxemburg.",
         "Description[tr]": "Lüksemburg içi toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у Люксембурзі.",
+        "Description[uz]": "Lyuksemburgdagi jamoat transporti.",
         "Description[zh_CN]": "卢森堡的公共交通。",
         "Description[zh_TW]": "盧森堡的公共運輸。",
         "Name": "Chemins de Fer Luxembourgeois (CFL)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Chemins de Fer Luxembourgeois (CFL)",
         "Name[sv]": "Chemins de Fer Luxembourgeois (CFL)",
         "Name[tr]": "Chemins de Fer Luxembourgeois (CFL)",
-        "Name[uk]": "Chemins de Fer Luxembourgeois (CFL)"
+        "Name[uk]": "Chemins de Fer Luxembourgeois (CFL)",
+        "Name[uz]": "Chemins de Fer Luxembourgeois (CFL)"
     },
     "attribution": {
         "homepage": "https://www.cfl.lu/",

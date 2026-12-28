@@ -32,6 +32,7 @@
         "Description[sv]": "Lokala transporter i och omkring Rostock, Tyskland.",
         "Description[tr]": "Almanya, Rostock içi ve çevresi için yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Ростоці і околицях, Німеччина.",
+        "Description[uz]": "Germaniyaning Rostok şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "德国罗斯托克及其周边地区的公共交通。",
         "Description[zh_TW]": "德國羅斯托克及其週邊的區域運輸。",
         "Name": "Rostocker Straßenbahn (RSAG)",
@@ -64,7 +65,8 @@
         "Name[sl]": "Rostocker Straßenbahn (RSAG)",
         "Name[sv]": "Rostocker Straßenbahn (RSAG)",
         "Name[tr]": "Rostocker Straßenbahn (RSAG)",
-        "Name[uk]": "Rostocker Straßenbahn (RSAG)"
+        "Name[uk]": "Rostocker Straßenbahn (RSAG)",
+        "Name[uz]": "Rostocker Straßenbahn (RSAG)"
     },
     "attribution": {
         "homepage": "https://www.rsag-online.de",

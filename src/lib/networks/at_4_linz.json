@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Linz, Österrike.",
         "Description[tr]": "Avusturya, Linz bölgesi yerel taşıma",
         "Description[uk]": "Місцевий транспорт у Лінці і околицях, Австрія.",
+        "Description[uz]": "Avstriyaning Lins şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "奥地利林茨及其周边地区的公共交通。",
         "Description[zh_TW]": "奧地利林茲與其週邊的區域運輸。",
         "Name": "Linz AG",
@@ -66,7 +67,8 @@
         "Name[sl]": "Linz AG",
         "Name[sv]": "Linz AG",
         "Name[tr]": "Linz AG",
-        "Name[uk]": "Linz AG"
+        "Name[uk]": "Linz AG",
+        "Name[uz]": "Linz AG"
     },
     "coverage": {
         "realtimeCoverage": {

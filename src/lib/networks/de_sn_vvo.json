@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Sachsen, Tyskland.",
         "Description[tr]": "Almanya, Saksonya için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у Саксонії, Німеччина.",
+        "Description[uz]": "Germaniyaning Saksoniya yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国萨克森的公共交通。",
         "Description[zh_TW]": "德國薩克森邦的公共運輸。",
         "Name": "Verkehrsverbund Oberelbe (VVO)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsverbund Oberelbe (VVO)",
         "Name[sv]": "Verkehrsverbund Oberelbe (VVO)",
         "Name[tr]": "Verkehrsverbund Oberelbe (VVO)",
-        "Name[uk]": "Verkehrsverbund Oberelbe (VVO)"
+        "Name[uk]": "Verkehrsverbund Oberelbe (VVO)",
+        "Name[uz]": "Verkehrsverbund Oberelbe (VVO)"
     },
     "coverage": {
         "anyCoverage": {

@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Helsingfors, Finland.",
         "Description[tr]": "Finlandiya, Helsinki içi ve çevresi yerel toplu taşıma.",
         "Description[uk]": "Місцевий громадський транспорт у Гельсінкі і околицях, Фінляндія.",
+        "Description[uz]": "Finlyandiyaning Helsinki şahri va uning atrofidagi mahalliy jamoat transporti.",
         "Description[zh_CN]": "芬兰赫尔辛基及其周边地区的公共交通。",
         "Description[zh_TW]": "芬蘭赫爾辛基與其週遭的區域公共運輸。",
         "Name": "Helsinki",
@@ -69,6 +70,7 @@
         "Name[tr]": "Helsinki",
         "Name[ug]": "خېلسىنكى",
         "Name[uk]": "Гельсінкі",
+        "Name[uz]": "Helsinki",
         "Name[zh_TW]": "赫爾辛基"
     },
     "attribution": {

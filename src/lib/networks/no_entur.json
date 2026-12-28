@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Norge.",
         "Description[tr]": "Norveç toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Норвегії.",
+        "Description[uz]": "Norvegiyadagi jamoat transporti.",
         "Description[zh_CN]": "挪威的公共交通。",
         "Description[zh_TW]": "挪威的公共運輸。",
         "Name": "Entur",
@@ -66,7 +67,8 @@
         "Name[sl]": "Entur",
         "Name[sv]": "Entur",
         "Name[tr]": "Entur",
-        "Name[uk]": "Entur"
+        "Name[uk]": "Entur",
+        "Name[uz]": "Entur"
     },
     "attribution": {
         "license": "Norwegian Licence for Open Government Data (NLOD)",

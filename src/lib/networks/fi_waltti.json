@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Waltti områden i Finland.",
         "Description[tr]": "Finlandiya’nın Waitti bölgeleri için toplu taşıma.",
         "Description[uk]": "Громадський транспорт у областях Валтті, Фінляндія.",
+        "Description[uz]": "Finlyandiyaning Waltti mintaqalaridagi jamoat transporti.",
         "Description[zh_CN]": "芬兰内有 Waltti 覆盖的公共交通。",
         "Description[zh_TW]": "Waltti regions in Finland 的公共運輸。",
         "Name": "Waltti",
@@ -66,7 +67,8 @@
         "Name[sl]": "Waltti",
         "Name[sv]": "Waltti",
         "Name[tr]": "Waltti",
-        "Name[uk]": "Waltti"
+        "Name[uk]": "Waltti",
+        "Name[uz]": "Waltti"
     },
     "coverage": {
         "realtimeCoverage": {

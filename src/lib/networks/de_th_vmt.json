@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Thuringia, Tyskland.",
         "Description[tr]": "Almanya, Thuringia için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у Тюрінґії, Німеччина.",
+        "Description[uz]": "Germaniyaning Tyuringiya yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国图林根的公共交通。",
         "Description[zh_TW]": "德國圖林根邦的公共運輸。",
         "Name": "Verkehrsverbund Mittelthüringen (VMT)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsverbund Mittelthüringen (VMT)",
         "Name[sv]": "Verkehrsverbund Mittelthüringen (VMT)",
         "Name[tr]": "Verkehrsverbund Mittelthüringen (VMT)",
-        "Name[uk]": "Verkehrsverbund Mittelthüringen (VMT)"
+        "Name[uk]": "Verkehrsverbund Mittelthüringen (VMT)",
+        "Name[uz]": "Verkehrsverbund Mittelthüringen (VMT)"
     },
     "attribution": {
         "homepage": "https://www.vmt-thueringen.de/",

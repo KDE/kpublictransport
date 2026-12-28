@@ -32,6 +32,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Zürich, Schweiz.",
         "Description[tr]": "İsviçre, Zürih kantonu için yerel toplu taşıma.",
         "Description[uk]": "Місцевий транспорт у кантоні Цюрих, Швейцарія",
+        "Description[uz]": "Şveysariyaning Syurix kantonidagi mahalliy jamoat transporti",
         "Description[zh_CN]": "瑞士苏黎世州当地的公共交通。",
         "Description[zh_TW]": "瑞士蘇黎世邦的區域公共運輸。",
         "Name": "Züricher Verkehrsverbund (ZVV)",
@@ -64,7 +65,8 @@
         "Name[sl]": "Züricher Verkehrsverbund (ZVV)",
         "Name[sv]": "Züricher Verkehrsverbund (ZVV)",
         "Name[tr]": "Züricher Verkehrsverbund (ZVV)",
-        "Name[uk]": "Züricher Verkehrsverbund (ZVV)"
+        "Name[uk]": "Züricher Verkehrsverbund (ZVV)",
+        "Name[uz]": "Züricher Verkehrsverbund (ZVV)"
     },
     "attribution": {
         "homepage": "https://zvv.ch/",

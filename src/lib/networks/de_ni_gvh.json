@@ -24,6 +24,7 @@
         "Description[sv]": "Kollektivtrafik i Hanover med omgivning, Tyskland.",
         "Description[tr]": "Almanya, Büyük Hanover için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у агломерації Ганновера, Німеччина.",
+        "Description[uz]": "Germaniyaning Katta Gannover hududidagi jamoat transporti.",
         "Name": "ÜSTRA Hannover (GVH)",
         "Name[ar]": "ÜSTRA Hannover (GVH)",
         "Name[ca@valencia]": "ÜSTRA Hannover (GVH)",
@@ -46,7 +47,8 @@
         "Name[sl]": "ÜSTRA Hannover (GVH)",
         "Name[sv]": "ÜSTRA Hannover (GVH)",
         "Name[tr]": "ÜSTRA Hannover (GVH)",
-        "Name[uk]": "ÜSTRA Hannover (GVH)"
+        "Name[uk]": "ÜSTRA Hannover (GVH)",
+        "Name[uz]": "ÜSTRA Hannover (GVH)"
     },
     "coverage": {
         "realtimeCoverage": {

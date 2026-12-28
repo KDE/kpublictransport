@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Atlanta, Georgia, USA.",
         "Description[tr]": "ABD, Georgia, Atlanta içi ve çevresi toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Атланті і околицях, Джорджія, США.",
+        "Description[uz]": "AQŞning Jorjiya ştatidagi Atlanta şahri va uning atrofidagi jamoat transporti.",
         "Description[zh_CN]": "美国佐治亚州亚特兰大及其周边地区的公共交通。",
         "Description[zh_TW]": "Atlanta, Georgia, US 及其週邊的公共運輸。",
         "Name": "Marta",
@@ -66,7 +67,8 @@
         "Name[sl]": "Marta",
         "Name[sv]": "Marta",
         "Name[tr]": "Marta",
-        "Name[uk]": "Marta"
+        "Name[uk]": "Marta",
+        "Name[uz]": "Marta"
     },
     "coverage": {
         "anyCoverage": {

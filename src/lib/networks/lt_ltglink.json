@@ -31,6 +31,7 @@
         "Description[sv]": "Tågoperatör i Litauen",
         "Description[tr]": "Litvanya’da tren operatörü",
         "Description[uk]": "Залізничний оператор у Литві",
+        "Description[uz]": "Litvadagi poyezdlar operatori",
         "Description[zh_TW]": "立陶宛的火車營運者",
         "Name": "LTG Link",
         "Name[ar]": "إل تي جي لينك",
@@ -61,7 +62,8 @@
         "Name[sl]": "LTG Link",
         "Name[sv]": "LTG Link",
         "Name[tr]": "LTG Link",
-        "Name[uk]": "LTG Link"
+        "Name[uk]": "LTG Link",
+        "Name[uz]": "LTG Link"
     },
     "attribution": {
         "homepage": "https://ltglink.lt/",

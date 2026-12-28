@@ -24,6 +24,7 @@
         "Description[sv]": "Lokal kollektivtrafik i Sydtyrolen.",
         "Description[tr]": "Güney Tirol içi ve çevresi yerel toplu taşıma.",
         "Description[uk]": "Місцевий громадський транспорт у Південному Тиролі.",
+        "Description[uz]": "Janubiy Tiroldagi mahalliy jamoat transporti.",
         "Name": "Südtirolmobil (STA)",
         "Name[ar]": "نقل جنوب تيرول (STA)",
         "Name[ca@valencia]": "Südtirolmobil (STA)",
@@ -46,7 +47,8 @@
         "Name[sl]": "Südtirolmobil (STA)",
         "Name[sv]": "Südtirolmobil (STA)",
         "Name[tr]": "Südtirolmobil (STA)",
-        "Name[uk]": "Südtirolmobil (STA)"
+        "Name[uk]": "Südtirolmobil (STA)",
+        "Name[uz]": "Südtirolmobil (STA)"
     },
     "attribution": {
         "homepage": "https://www.sta.bz.it/de/",

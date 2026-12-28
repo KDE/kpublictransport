@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i Schleswig-Holstein, Tyskland.",
         "Description[tr]": "Almanya, Schlesweig-Holstein için yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у землі Шлезвіг-Гольштейн, Німеччина.",
+        "Description[uz]": "Germaniyaning Şlezvig-Golşteyn yeridagi mahalliy transport.",
         "Description[zh_CN]": "德国石勒苏益格-荷尔斯泰因当地的公共交通。",
         "Description[zh_TW]": "德國什勒斯維希-霍爾斯坦邦的區域運輸。",
         "Name": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)",
         "Name[sv]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)",
         "Name[tr]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)",
-        "Name[uk]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)"
+        "Name[uk]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)",
+        "Name[uz]": "Nahverkehrsverbund Schleswig-Holstein (NAH.SH)"
     },
     "attribution": {
         "homepage": "https://www.nah.sh/",

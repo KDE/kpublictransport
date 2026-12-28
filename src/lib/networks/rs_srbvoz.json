@@ -28,6 +28,7 @@
         "Description[sv]": "Tågoperatör i Serbien",
         "Description[tr]": "Sırbistan’da tren operatörü",
         "Description[uk]": "Залізничний оператор у Сербії",
+        "Description[uz]": "Serbiyadagi poyezdlar operatori",
         "Name": "Srbijavoz",
         "Name[ar]": "صربيافوز",
         "Name[ca@valencia]": "Srbijavoz",
@@ -57,7 +58,8 @@
         "Name[sl]": "Srbijavoz",
         "Name[sv]": "Srbijavoz",
         "Name[tr]": "Srbijavoz",
-        "Name[uk]": "Srbijavoz"
+        "Name[uk]": "Srbijavoz",
+        "Name[uz]": "Srbijavoz"
     },
     "attribution": {
         "homepage": "https://srbijavoz.rs/",

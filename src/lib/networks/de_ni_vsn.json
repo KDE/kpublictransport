@@ -32,6 +32,7 @@
         "Description[sv]": "Kollektivtrafik i södra Niedersachsen, Tyskland.",
         "Description[tr]": "Almanya, Aşağı Güney Saksonya için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у південній Нижній Саксонії, Німеччина.",
+        "Description[uz]": "Germaniyaning janubiy Quyi Saksoniya hududidagi jamoat transporti.",
         "Description[zh_CN]": "德国下萨克森南部的公共交通。",
         "Description[zh_TW]": "德國下薩克森邦南部的公共運輸。",
         "Name": "Verkehrsverbund Süd-Niedersachsen (VSN)",
@@ -64,7 +65,8 @@
         "Name[sl]": "Verkehrsverbund Süd-Niedersachsen (VSN)",
         "Name[sv]": "Verkehrsverbund Süd-Niedersachsen (VSN)",
         "Name[tr]": "Verkehrsverbund Süd-Niedersachsen (VSN)",
-        "Name[uk]": "Verkehrsverbund Süd-Niedersachsen (VSN)"
+        "Name[uk]": "Verkehrsverbund Süd-Niedersachsen (VSN)",
+        "Name[uz]": "Verkehrsverbund Süd-Niedersachsen (VSN)"
     },
     "attribution": {
         "homepage": "https://vsninfo.de/",

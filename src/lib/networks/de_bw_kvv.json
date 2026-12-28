@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring Karlsruhe, Tyskland.",
         "Description[tr]": "Almanya, Karlsruhe içi ve çevresi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Карлсруе і околицях, Німеччина.",
+        "Description[uz]": "Germaniyaning Karlsrue şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "德国卡尔斯鲁厄及其周边地区的公共交通。",
         "Description[zh_TW]": "德國卡爾斯魯厄及其週邊的區域運輸。",
         "Name": "Karlsruher Verkehrsverbund (KVV)",
@@ -67,6 +68,7 @@
         "Name[sv]": "Karlsruher Verkehrsverbund (KVV)",
         "Name[tr]": "Karlsruher Verkehrsverbund (KVV)",
         "Name[uk]": "Karlsruher Verkehrsverbund (KVV)",
+        "Name[uz]": "Karlsruher Verkehrsverbund (KVV)",
         "Name[zh_TW]": "Karlsruher Verkehrsverbund (KVV)"
     },
     "coverage": {

@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i och omkring München, Tyskland.",
         "Description[tr]": "Almanya, Münih içi ve çevresi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Мюнхені і околицях, Німеччина.",
+        "Description[uz]": "Germaniyaning Myunxen şahri va uning atrofidagi mahalliy transport.",
         "Description[zh_CN]": "德国慕尼黑及其周边地区的公共交通。",
         "Description[zh_TW]": "德國慕尼黑及其週邊的區域運輸。",
         "Name": "Münchener Verkehrs- und Tarifverbund (MVV)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Münchener Verkehrs- und Tarifverbund (MVV)",
         "Name[sv]": "Münchener Verkehrs- und Tarifverbund (MVV)",
         "Name[tr]": "Münchener Verkehrs- und Tarifverbund (MVV)",
-        "Name[uk]": "Münchener Verkehrs- und Tarifverbund (MVV)"
+        "Name[uk]": "Münchener Verkehrs- und Tarifverbund (MVV)",
+        "Name[uz]": "Münchener Verkehrs- und Tarifverbund (MVV)"
     },
     "coverage": {
         "realtimeCoverage": {

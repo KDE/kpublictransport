@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i Bayern, Tyskland.",
         "Description[tr]": "Almanya, Bavarya bölgesi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у Баварії, Німеччина.",
+        "Description[uz]": "Germaniyaning Bavariya yeridagi mahalliy transport.",
         "Description[zh_CN]": "德国巴伐利亚当地的公共交通。",
         "Description[zh_TW]": "德國巴伐利亞邦的區域運輸。",
         "Name": "Bayern Fahrplan",
@@ -66,7 +67,8 @@
         "Name[sl]": "Bayern Fahrplan",
         "Name[sv]": "Bayern Fahrplan",
         "Name[tr]": "Bayern Fahrplan",
-        "Name[uk]": "Bayern Fahrplan"
+        "Name[uk]": "Bayern Fahrplan",
+        "Name[uz]": "Bayern Fahrplan"
     },
     "coverage": {
         "realtimeCoverage": {

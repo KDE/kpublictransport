@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal och nationell transportoperatör i Irland.",
         "Description[tr]": "İrlanda içi yerel ve ulusal taşıma.",
         "Description[uk]": "Місцевий і загальнодержавний транспорт у Ірландії.",
+        "Description[uz]": "Irlandiyadagi mahalliy va milliy transport.",
         "Description[zh_CN]": "爱尔兰的当地公交及国际公交",
         "Name": "Transport For Ireland",
         "Name[ar]": "النقل لأيرلندا",
@@ -65,7 +66,8 @@
         "Name[sl]": "Transport For Ireland",
         "Name[sv]": "Transport For Ireland",
         "Name[tr]": "İrlanda Taşıma",
-        "Name[uk]": "Транспорт у Ірландії"
+        "Name[uk]": "Транспорт у Ірландії",
+        "Name[uz]": "Transport For Ireland"
     },
     "coverage": {
         "realtimeCoverage": {

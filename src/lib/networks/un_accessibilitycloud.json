@@ -32,6 +32,7 @@
         "Description[sv]": "Realtidsinformation för hissar och rulltrappor.",
         "Description[tr]": "Asansörler ve yürüyen merdivenler için canlı durum bilgisi.",
         "Description[uk]": "Інтерактивні відомості щодо стану для ліфтів і ескалаторів.",
+        "Description[uz]": "Liftlar va eskalatorlarning real vaqtdagi holati haqida maʼlumot.",
         "Description[zh_CN]": "升降梯和手扶梯的实时状态信息。",
         "Description[zh_TW]": "電梯與手扶梯的即時狀態資訊。",
         "Name": "Accessibility Cloud",
@@ -65,6 +66,7 @@
         "Name[sv]": "Accessibility Cloud",
         "Name[tr]": "Erişilebilirlik Bulutu",
         "Name[uk]": "Хмара доступності",
+        "Name[uz]": "Accessibility Cloud",
         "Name[zh_TW]": "無障礙雲端 (Accessibility Cloud)"
     },
     "attribution": {

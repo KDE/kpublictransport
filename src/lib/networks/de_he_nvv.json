@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i norra Hesse, Tyskland.",
         "Description[tr]": "Almanya, kuzey Hesse bölgesi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у північному Гессені, Німеччина.",
+        "Description[uz]": "Germaniyaning şimoliy Gessen hududidagi mahalliy transport.",
         "Description[zh_CN]": "德国黑森北部当地的公共交通。",
         "Description[zh_TW]": "德國黑森邦北部的區域運輸。",
         "Name": "Nordhessischer Verkehrsverbund (NVV)",
@@ -65,7 +66,8 @@
         "Name[sl]": "Nordhessischer Verkehrsverbund (NVV)",
         "Name[sv]": "Nordhessischer Verkehrsverbund (NVV)",
         "Name[tr]": "Nordhessischer Verkehrsverbund (NVV)",
-        "Name[uk]": "Nordhessischer Verkehrsverbund (NVV)"
+        "Name[uk]": "Nordhessischer Verkehrsverbund (NVV)",
+        "Name[uz]": "Nordhessischer Verkehrsverbund (NVV)"
     },
     "attribution": {
         "homepage": "https://www.nvv.de/",

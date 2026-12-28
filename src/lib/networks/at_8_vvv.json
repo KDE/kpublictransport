@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal kollektivtrafik i Vorarlberg, Österrike.",
         "Description[tr]": "Avusturya, Vorarlberg için bölgesel toplu taşıma.",
         "Description[uk]": "Місцевий транспорт у Форарльберзі, Австралія.",
+        "Description[uz]": "Avstriyaning Forarlberg hududidagi mintaqaviy jamoat transporti.",
         "Description[zh_CN]": "奥地利福拉尔贝格州地区的公共交通。",
         "Description[zh_TW]": "奧地利福拉爾貝格邦的地區公共運輸。",
         "Name": "Verkehrsverbund Vorarlberg (VVV)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsverbund Vorarlberg (VVV)",
         "Name[sv]": "Verkehrsverbund Vorarlberg (VVV)",
         "Name[tr]": "Verkehrsverbund Vorarlberg (VVV)",
-        "Name[uk]": "Verkehrsverbund Vorarlberg (VVV)"
+        "Name[uk]": "Verkehrsverbund Vorarlberg (VVV)",
+        "Name[uz]": "Verkehrsverbund Vorarlberg (VVV)"
     },
     "coverage": {
         "realtimeCoverage": {

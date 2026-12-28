@@ -32,6 +32,7 @@
         "Description[sv]": "Kollektivtrafik i Schweiz.",
         "Description[tr]": "İsviçre için toplu taşıma.",
         "Description[uk]": "Громадський транспорт у Швейцарії.",
+        "Description[uz]": "Şveysariyadagi jamoat transporti.",
         "Description[zh_TW]": "瑞士的公共運輸。",
         "Name": "opentransportdata.swiss",
         "Name[ar]": "بيانات النقل المفتوحة.سويس",
@@ -64,6 +65,7 @@
         "Name[sv]": "opentransportdata.swiss",
         "Name[tr]": "açıktaşımaverisi.swiss",
         "Name[uk]": "opentransportdata.swiss",
+        "Name[uz]": "opentransportdata.swiss",
         "Name[zh_TW]": "opentransportdata.swiss"
     },
     "attribution": {

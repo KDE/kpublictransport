@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal kollektivtrafik i Oberösterreich.",
         "Description[tr]": "Yukarı Avusturya bölgesi toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у Верхній Австрії.",
+        "Description[uz]": "Yuqori Avstriyadagi mintaqaviy jamoat transporti.",
         "Description[zh_CN]": "上奥地利州地区的公共交通。",
         "Description[zh_TW]": "奧地利上奧地利邦的地區公共運輸。",
         "Name": "Oberösterreichischer Verkehrsverbund (OÖVV)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Oberösterreichischer Verkehrsverbund (OÖVV)",
         "Name[sv]": "Oberösterreichischer Verkehrsverbund (OÖVV)",
         "Name[tr]": "Oberösterreichischer Verkehrsverbund (OÖVV)",
-        "Name[uk]": "Oberösterreichischer Verkehrsverbund (OÖVV)"
+        "Name[uk]": "Oberösterreichischer Verkehrsverbund (OÖVV)",
+        "Name[uz]": "Oberösterreichischer Verkehrsverbund (OÖVV)"
     },
     "coverage": {
         "realtimeCoverage": {

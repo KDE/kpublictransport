@@ -33,6 +33,7 @@
         "Description[sv]": "Lokal transportoperatör i Rhein-Ruhr-området, Tyskland.",
         "Description[tr]": "Almanya, Rhein-Ruhr bölgesi yerel taşıma.",
         "Description[uk]": "Місцевий транспорт у регіоні Рейн-Рур, Німеччина.",
+        "Description[uz]": "Germaniyaning Reyn-Rur hududidagi mahalliy transport.",
         "Description[zh_CN]": "德国莱茵-鲁尔地区的公共交通。",
         "Description[zh_TW]": "德國萊茵-魯爾都會區的區域運輸。",
         "Name": "Verkehrsverbund Rhein-Ruhr (VRR)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsverbund Rhein-Ruhr (VRR)",
         "Name[sv]": "Verkehrsverbund Rhein-Ruhr (VRR)",
         "Name[tr]": "Verkehrsverbund Rhein-Ruhr (VRR)",
-        "Name[uk]": "Verkehrsverbund Rhein-Ruhr (VRR)"
+        "Name[uk]": "Verkehrsverbund Rhein-Ruhr (VRR)",
+        "Name[uz]": "Verkehrsverbund Rhein-Ruhr (VRR)"
     },
     "coverage": {
         "realtimeCoverage": {

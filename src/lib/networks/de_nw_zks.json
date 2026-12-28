@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Nordrhein-Westfalen, Tyskland.",
         "Description[tr]": "Almanya, Kuzey Rhine-Westphalia için toplu taşıma.",
         "Description[uk]": "Громадський транспорт у землі Північна Рейн-Вестфалія, Німеччина.",
+        "Description[uz]": "Germaniyaning Şimoliy Reyn-Vestfaliya yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国北莱茵-威斯特法伦的公共交通。",
         "Description[zh_TW]": "德國北萊茵-西伐利亞邦的公共運輸。",
         "Name": "DELFI NRW (mobil.nrw)",
@@ -57,7 +58,8 @@
         "Name[sl]": "DELFI NRW (mobil.nrw)",
         "Name[sv]": "DELFI NRW (mobil.nrw)",
         "Name[tr]": "DELFI NRW (mobil.nrw)",
-        "Name[uk]": "DELFI NRW (mobil.nrw)"
+        "Name[uk]": "DELFI NRW (mobil.nrw)",
+        "Name[uz]": "DELFI NRW (mobil.nrw)"
     },
     "coverage": {
         "anyCoverage": {

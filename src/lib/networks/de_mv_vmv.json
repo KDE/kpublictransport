@@ -33,6 +33,7 @@
         "Description[sv]": "Kollektivtrafik i Mecklenburg-Vorpommern, Tyskland.",
         "Description[tr]": "Almanya, Mecklenburg-Batı Pomerania için toplu taşıma.",
         "Description[uk]": "Дані щодо громадського транспорту у землі Мекленбурґ-Західна Померанія, Німеччина.",
+        "Description[uz]": "Germaniyaning Meklenburg-Oldingi Pomeraniya yeridagi jamoat transporti.",
         "Description[zh_CN]": "德国梅克伦堡-前波美拉尼亚的公共交通。",
         "Description[zh_TW]": "德國梅克倫堡-佛波門邦的公共運輸。",
         "Name": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)",
@@ -66,7 +67,8 @@
         "Name[sl]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)",
         "Name[sv]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)",
         "Name[tr]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)",
-        "Name[uk]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)"
+        "Name[uk]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)",
+        "Name[uz]": "Verkehrsgesellschaft Mecklenburg-Vorpommern (VMV)"
     },
     "coverage": {
         "realtimeCoverage": {

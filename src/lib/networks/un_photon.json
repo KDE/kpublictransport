@@ -22,6 +22,7 @@
         "Description[sv]": "Global platssökning",
         "Description[tr]": "Global konum arama",
         "Description[uk]": "Глобальний пошук місця",
+        "Description[uz]": "Global joylaşuv qidiruvi",
         "Name": "Komoot",
         "Name[ar]": "Komoot",
         "Name[ca@valencia]": "Komoot",
@@ -42,7 +43,8 @@
         "Name[sl]": "Komoot",
         "Name[sv]": "Komoot",
         "Name[tr]": "Komoot",
-        "Name[uk]": "Komoot"
+        "Name[uk]": "Komoot",
+        "Name[uz]": "Komoot"
     },
     "attribution": {
         "name": "OpenStreetMap",
