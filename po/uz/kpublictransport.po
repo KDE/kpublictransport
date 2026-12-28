@@ -1,0 +1,589 @@
+# Uzbek translations for kpublictransport package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kpublictransport package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kpublictransport\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-23 09:34+0000\n"
+"PO-Revision-Date: 2026-12-23 09:34+0000\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: lib/backends/motis2parser.cpp:405
+#, kde-format
+msgid "The timetable is outdated since %1"
+msgstr "Jadval %1 dan beri eskirgan"
+
+#: lib/datatypes/classutil.cpp:29
+#, kde-format
+msgctxt "train seating class"
+msgid "First class"
+msgstr "Birinçi klass"
+
+#: lib/datatypes/classutil.cpp:32
+#, kde-format
+msgctxt "train seating class"
+msgid "Second class"
+msgstr "Ikkinçi klass"
+
+#: lib/datatypes/classutil.cpp:35
+#, kde-format
+msgctxt "train seating class"
+msgid "First/second class"
+msgstr "Birinçi/ikkinçi klass"
+
+#: lib/datatypes/feature.cpp:52
+#, kde-format
+msgctxt "train coach feature"
+msgid "Air conditioning"
+msgstr "Konditsioner"
+
+#: lib/datatypes/feature.cpp:54
+#, kde-format
+msgctxt "train coach feature"
+msgid "Bistro or restaurant"
+msgstr "Bistro yoki restoran"
+
+#: lib/datatypes/feature.cpp:56
+#, kde-format
+msgctxt "train coach feature"
+msgid "Toddler area"
+msgstr "Kiçik bolalar hududi"
+
+#: lib/datatypes/feature.cpp:58
+#, kde-format
+msgctxt "train coach feature"
+msgid "Family area"
+msgstr "Oilaviy hudud"
+
+#: lib/datatypes/feature.cpp:60
+#, kde-format
+msgctxt "train coach feature"
+msgid "Wheelchair accessible"
+msgstr "Nogironlar aravaçasi uçun qulay"
+
+#: lib/datatypes/feature.cpp:62
+#, kde-format
+msgctxt "train coach feature"
+msgid "Quiet area"
+msgstr "Sokin hudud"
+
+#: lib/datatypes/feature.cpp:64
+#, kde-format
+msgctxt "train coach feature"
+msgid "Business area"
+msgstr "Biznes hudud"
+
+#: lib/datatypes/feature.cpp:66
+#, kde-format
+msgctxt "train coach feature"
+msgid "Bike storage"
+msgstr "Velosiped saqlaş joyi"
+
+#: lib/datatypes/feature.cpp:68
+#, kde-format
+msgctxt "train coach feature"
+msgid "Toilet"
+msgstr "Hojatxona"
+
+#: lib/datatypes/feature.cpp:70
+#, kde-format
+msgctxt "train coach feature"
+msgid "Wheelchair accessible toilet"
+msgstr "Nogironlar aravaçasi uçun qulay hojatxona"
+
+#: lib/datatypes/feature.cpp:72
+#, kde-format
+msgctxt "train coach feature"
+msgid "Information point"
+msgstr "Maʼlumot nuqtasi"
+
+#: lib/datatypes/feature.cpp:74
+#, kde-format
+msgctxt "train coach feature"
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: lib/datatypes/feature.cpp:76
+#, kde-format
+msgctxt "train coach feature"
+msgid "Power sockets"
+msgstr "Elektr rozetkalari"
+
+#: lib/datatypes/feature.cpp:78
+#, kde-format
+msgctxt "train coach feature"
+msgid "Sleeper Compartment"
+msgstr "Yotoq kupesi"
+
+#: lib/datatypes/individualtransport.cpp:73
+#, kde-format
+msgctxt "mode of individual transport"
+msgid "Bike"
+msgstr "Velosiped"
+
+#: lib/datatypes/individualtransport.cpp:75
+#, kde-format
+msgctxt "mode of individual transport"
+msgid "Car"
+msgstr "Avtomobil"
+
+#: lib/datatypes/individualtransport.cpp:77 lib/datatypes/journey.cpp:564
+#, kde-format
+msgctxt "mode of individual transport"
+msgid "Walk"
+msgstr "Piyoda"
+
+#: lib/datatypes/journey.cpp:566
+#, kde-format
+msgid "Wait"
+msgstr "Kutiş"
+
+#: lib/datatypes/platform.cpp:112
+#, kde-format
+msgctxt "train platform"
+msgid "Platform %1"
+msgstr "Platforma %1"
+
+#: lib/datatypes/platform.cpp:112
+#, kde-format
+msgctxt "abbreviated train platform"
+msgid "Pl. %1"
+msgstr "Pl. %1"
+
+#: lib/datatypes/platform.cpp:116
+#, kde-format
+msgctxt "bus platform"
+msgid "Platform %1"
+msgstr "Platforma %1"
+
+#: lib/datatypes/platform.cpp:116
+#, kde-format
+msgctxt "abbreviated bus platform"
+msgid "Pl. %1"
+msgstr "Pl. %1"
+
+#: lib/datatypes/platform.cpp:119
+#, kde-format
+msgctxt "boat/ferry pier/terminal"
+msgid "Pier %1"
+msgstr "Pristan %1"
+
+#: lib/datatypes/platform.cpp:119
+#, kde-format
+msgctxt "abbreviated boat/ferry pier/terminal"
+msgid "Pier %1"
+msgstr "Pr. %1"
+
+#: lib/datatypes/platform.cpp:121
+#, kde-format
+msgctxt "airport gate"
+msgid "Gate %1"
+msgstr "Darvoza %1"
+
+#: lib/datatypes/platform.cpp:121
+#, kde-format
+msgctxt "abbreviated airport gate"
+msgid "Gate %1"
+msgstr "Darvoza %1"
+
+#: lib/datatypes/platform.cpp:143
+#, kde-format
+msgctxt "train platform"
+msgid "Platform"
+msgstr "Platforma"
+
+#: lib/datatypes/platform.cpp:147
+#, kde-format
+msgctxt "bus platform"
+msgid "Platform"
+msgstr "Platforma"
+
+#: lib/datatypes/platform.cpp:150
+#, kde-format
+msgctxt "boat/ferry pier/terminal"
+msgid "Pier"
+msgstr "Pristan"
+
+#: lib/datatypes/platform.cpp:152
+#, kde-format
+msgctxt "airport gate"
+msgid "Gate"
+msgstr "Darvoza"
+
+#: lib/datatypes/rentalvehicle.cpp:181
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented bike"
+msgstr "Ijaraga olingan velosiped"
+
+#: lib/datatypes/rentalvehicle.cpp:183
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented moped"
+msgstr "Ijaraga olingan moped"
+
+#: lib/datatypes/rentalvehicle.cpp:185
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented kick scooter"
+msgstr "Ijaraga olingan samokat"
+
+#: lib/datatypes/rentalvehicle.cpp:187
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented car"
+msgstr "Ijaraga olingan avtomobil"
+
+#: lib/datatypes/rentalvehicle.cpp:189
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented cargo bike"
+msgstr "Ijaraga olingan yuk velosipedi"
+
+#: lib/datatypes/rentalvehicle.cpp:192
+#, kde-format
+msgctxt "rental vehicle type"
+msgid "Rented vehicle"
+msgstr "Ijaraga olingan transport vositasi"
+
+#: lib/datatypes/vehicle.cpp:79
+#, kde-format
+msgctxt "train coach type"
+msgid "Sleeping car"
+msgstr "Yotoq vagon"
+
+#: lib/datatypes/vehicle.cpp:81
+#, kde-format
+msgctxt "train coach type"
+msgid "Couchette car"
+msgstr "Kupe vagon"
+
+#: lib/datatypes/vehicle.cpp:83
+#, kde-format
+msgctxt "train coach type"
+msgid "Restaurant car"
+msgstr "Vagon-restoran"
+
+#: lib/datatypes/vehicle.cpp:85
+#, kde-format
+msgctxt "train coach type"
+msgid "Car transport car"
+msgstr "Avtomobil taşiş vagoni"
+
+#: lib/models/backendmodel.cpp:103 quick/BackendPage.qml:146
+#, kde-format
+msgid "European Union"
+msgstr "Yevropa Ittifoqi"
+
+#: lib/models/backendmodel.cpp:106 quick/BackendPage.qml:148
+#, kde-format
+msgid "Kosovo"
+msgstr "Kosovo"
+
+#: quick/BackendPage.qml:24
+#, kde-format
+msgid "Check for Updates"
+msgstr "Yangilanişlarni tekşiriş"
+
+#: quick/BackendPage.qml:38
+#, kde-format
+msgid "Already up to date."
+msgstr "Allaqaçon eng sönggi holatda."
+
+#: quick/BackendPage.qml:41
+#, kde-format
+msgid "Update successful."
+msgstr "Muvaffaqiyatli yangilandi."
+
+#: quick/BackendPage.qml:47
+#, kde-format
+msgid "Update failed."
+msgstr "Yangilaş amalga oşmadi."
+
+#: quick/BackendPage.qml:53
+#, kde-format
+msgid "Public Transport Information Sources"
+msgstr "Jamoat transporti maʼlumot manbalari"
+
+#: quick/BackendPage.qml:130 quick/BackendPage.qml:144
+#, kde-format
+msgid "Global"
+msgstr "Global"
+
+#: quick/BackendPage.qml:132
+#, kde-format
+msgid "🇪🇺 European Union"
+msgstr "🇪🇺 Yevropa Ittifoqi"
+
+#: quick/BackendPage.qml:134
+#, kde-format
+msgid "🇽🇰 Kosovo"
+msgstr "🇽🇰 Kosovo"
+
+#: quick/BackendPage.qml:137
+#, kde-format
+msgctxt "emoji flag, country name"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: quick/ExpectedTimeLabel.qml:36
+#, kde-format
+msgctxt "a train/bus journey canceled by its operator"
+msgid "Canceled"
+msgstr "Bekor qilingan"
+
+#: quick/ExpectedTimeLabel.qml:38
+#, kde-format
+msgctxt "duration of the delay"
+msgid "Delayed %1"
+msgstr "%1 keçikdi"
+
+#: quick/ExpectedTimeLabel.qml:40
+#, kde-format
+msgctxt "earlier arrival/departure"
+msgid "%1 earlier"
+msgstr "%1 oldinroq"
+
+#: quick/ExpectedTimeLabel.qml:42
+#, kde-format
+msgctxt "@info"
+msgid "On time"
+msgstr "Öz vaqtida"
+
+#: quick/FeatureDelegate.qml:40
+#, kde-format
+msgid "Availability unknown"
+msgstr "Mavjudligi nomaʼlum"
+
+#: quick/FeatureDelegate.qml:42
+#, kde-format
+msgid "Not available"
+msgstr "Mavjud emas"
+
+#: quick/FeatureDelegate.qml:44
+#, kde-format
+msgid "Currently not available"
+msgstr "Hozirça mavjud emas"
+
+#: quick/FeatureDelegate.qml:46
+#, kde-format
+msgctxt "bike/wheelchair spaces on a train/bus"
+msgid "One space"
+msgid_plural "%1 spaces"
+msgstr[0] "Bitta joy"
+msgstr[1] "%1 ta joy"
+
+#: quick/FeatureIcon.qml:58
+#, kde-format
+msgid "%1 (availability unknown)"
+msgstr "%1 (mavjudligi nomaʼlum)"
+
+#: quick/FeatureIcon.qml:60
+#, kde-format
+msgid "%1 (not available)"
+msgstr "%1 (mavjud emas)"
+
+#: quick/FeatureIcon.qml:62
+#, kde-format
+msgctxt "bike/wheelchair spaces on a train/bus"
+msgid "%2 (one space)"
+msgid_plural "%2 (%1 spaces)"
+msgstr[0] "%2 (bitta joy)"
+msgstr[1] "%2 (%1 ta joy)"
+
+#: quick/OccupancyIndicator.qml:39
+#, kde-format
+msgctxt "vehicle occupancy"
+msgid "Low occupancy"
+msgstr "Kam band"
+
+#: quick/OccupancyIndicator.qml:40
+#, kde-format
+msgctxt "vehicle occupancy"
+msgid "Medium occupancy"
+msgstr "Örtaça band"
+
+#: quick/OccupancyIndicator.qml:41
+#, kde-format
+msgctxt "vehicle occupancy"
+msgid "High occupancy"
+msgstr "Köp band"
+
+#: quick/OccupancyIndicator.qml:42
+#, kde-format
+msgctxt "vehicle occupancy"
+msgid "Full"
+msgstr "Töla"
+
+#: quick/private/CountryComboBox.qml:45
+#, kde-format
+msgid "Select country"
+msgstr "Mamlakatni tanlaş"
+
+#: quick/private/CurrentLocationDelegate.qml:43
+#, kde-format
+msgid "Current Location"
+msgstr "Joriy joylaşuv"
+
+#: quick/private/CurrentLocationDelegate.qml:100
+#, kde-format
+msgid "Determining Location…"
+msgstr "Joylaşuv aniqlanmoqda…"
+
+#: quick/private/CurrentLocationDelegate.qml:102
+#, kde-format
+msgid "Waiting for more accurate location…"
+msgstr "Aniqroq joylaşuv kutilmoqda…"
+
+#: quick/private/CurrentLocationDelegate.qml:105
+#, kde-format
+msgid "Looking up address…"
+msgstr "Manzil qidirilmoqda…"
+
+#: quick/private/CurrentLocationDelegate.qml:174
+#, kde-format
+msgid "Failed to determine accurate enough location."
+msgstr "Yetarli darajada aniq joylaşuvni aniqlab bölmadi."
+
+#: quick/private/CurrentLocationDelegate.qml:176
+#, kde-format
+msgid "Failed to determine location."
+msgstr "Joylaşuvni aniqlab bölmadi."
+
+#: quick/StopoverFormDelegate.qml:98
+#, kde-format
+msgctxt "departure stop"
+msgid "From %1"
+msgstr "%1 dan"
+
+#: quick/StopoverFormDelegate.qml:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Show More…"
+msgstr "Köproq körsatiş…"
+
+#: quick/StopoverInformationView.qml:43
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: quick/StopoverInformationView.qml:61
+#, kde-format
+msgid "Occupancy"
+msgstr "Bandlik"
+
+#: quick/StopoverInformationView.qml:76
+#, kde-format
+msgid "Amenities"
+msgstr "Qulayliklar"
+
+#: quick/StopoverInformationView.qml:91
+#, kde-format
+msgctxt "operator/provider of a rail/bus service"
+msgid "Operator"
+msgstr "Operator"
+
+#: quick/StopPickerPage.qml:52
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Clear History"
+msgstr "Tarixni tozalaş"
+
+#: quick/StopPickerPage.qml:53
+#, kde-format
+msgctxt "@info"
+msgid "Do you really want to remove all previously searched locations?"
+msgstr "Rostdan ham avval qidirilgan barça joylaşuvlarni olib taşlamoqçimisiz?"
+
+#: quick/StopPickerPage.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: quick/StopPickerPage.qml:72
+#, kde-format
+msgctxt "@action"
+msgid "Clear history"
+msgstr "Tarixni tozalaş"
+
+#: quick/StopPickerPage.qml:81
+#, kde-format
+msgctxt "@action"
+msgid "Sort by name"
+msgstr "Nomi böyiça saralaş"
+
+#: quick/StopPickerPage.qml:89
+#, kde-format
+msgctxt "@action"
+msgid "Most recently used"
+msgstr "Eng sönggi foydalanilgan"
+
+#: quick/StopPickerPage.qml:96
+#, kde-format
+msgctxt "@action"
+msgid "Most often used"
+msgstr "Eng köp foydalanilgan"
+
+#: quick/StopPickerPage.qml:204
+#, kde-format
+msgctxt "locality, region, country"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: quick/StopPickerPage.qml:209
+#, kde-format
+msgctxt "locality, country"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: quick/StopPickerPage.qml:213
+#, kde-format
+msgctxt "region, country"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: quick/StopPickerPage.qml:236
+#, kde-format
+msgctxt "location name, locality, region, country"
+msgid "%1, %2, %3, %4"
+msgstr "%1, %2, %3, %4"
+
+#: quick/StopPickerPage.qml:242
+#, kde-format
+msgctxt "location name, locality, country"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: quick/StopPickerPage.qml:247
+#, kde-format
+msgctxt "location name, region, country"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: quick/StopPickerPage.qml:252
+#, kde-format
+msgctxt "location name, country"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: quick/StopPickerPage.qml:283
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove history entry"
+msgstr "Tarix yozuvini olib taşlaş"
+
+#: quick/StopPickerPage.qml:341
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No locations found"
+msgstr "Joylaşuvlar topilmadi"
