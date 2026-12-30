@@ -44,8 +44,14 @@ Kirigami.Padding {
     /** Displayed name of the public transport line. */
     property string lineName: root.line.name
 
+    /** Height of the icon/logo. */
+    property real iconHeight: Kirigami.Units.iconSizes.smallMedium
+
+    /** Font property of the name label. */
+    property alias font: lineNameLabel.font
+
     /** The lower limit of the width this item can take **/
-    readonly property int minimumWidth: Kirigami.Units.iconSizes.smallMedium + Kirigami.Units.smallSpacing * 2
+    readonly property int minimumWidth: iconHeight + Kirigami.Units.smallSpacing * 2
 
     /**
      * Whether the item should try to adapt to a lack of space (width)
@@ -53,8 +59,11 @@ Kirigami.Padding {
     **/
     property bool squashToFit: false
 
+    // internal
+    readonly property real __spacingScaleFactor: Math.max(1, root.iconHeight / Kirigami.Units.iconSizes.smallMedium)
+
     leftPadding: Kirigami.Units.smallSpacing
-    rightPadding: Kirigami.Units.smallSpacing
+    rightPadding: Kirigami.Units.smallSpacing * (lineNameLabel.visible ? root.__spacingScaleFactor : 1)
     topPadding: Kirigami.Units.smallSpacing
     bottomPadding: Kirigami.Units.smallSpacing
 
@@ -77,7 +86,7 @@ Kirigami.Padding {
             + (lineNameLabel.visible
                 ? Kirigami.Units.smallSpacing + lineNameLabel.implicitWidth
                 : 0)
-        implicitHeight: Kirigami.Units.iconSizes.smallMedium
+        implicitHeight: root.iconHeight
 
         KPublicTransport.TransportIcon {
             id: transportIcon
@@ -87,12 +96,12 @@ Kirigami.Padding {
                 : Kirigami.Theme.textColor
 
             isMask: true
-            iconHeight: Kirigami.Units.iconSizes.smallMedium
+            iconHeight: root.iconHeight
             source: root.iconName
             Accessible.name: root.modeName
 
             width: implicitWidth
-            height: Kirigami.Units.iconSizes.smallMedium
+            height: root.iconHeight
 
             anchors.verticalCenter: parent.verticalCenter
 
@@ -136,12 +145,12 @@ Kirigami.Padding {
                         - Kirigami.Units.smallSpacing))
                 : 0
 
-            height: Kirigami.Units.iconSizes.smallMedium
+            height: root.iconHeight
 
             anchors.verticalCenter: parent.verticalCenter
 
             x: transportIcon.x + transportIcon.width
-                + (visible ? Kirigami.Units.smallSpacing : 0)
+                + (visible ? Kirigami.Units.smallSpacing * root.__spacingScaleFactor: 0)
         }
     }
 

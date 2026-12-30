@@ -74,6 +74,18 @@ Kirigami.Page {
             })
         }
 
+        // larger sizes
+        KPublicTransport.TransportNameControl {
+            line: ({
+                mode: KPublicTransport.Line.Train,
+                name: "U1",
+                color: "#65BD00",
+                textColor: "white"
+            })
+            iconHeight: Kirigami.Units.iconSizes.huge
+            font.pixelSize: iconHeight
+        }
+
         RowLayout {
             KPublicTransport.TransportNameControl {
                 journeySection: ({
