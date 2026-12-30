@@ -194,7 +194,7 @@ struct {
     { Line::LongDistanceTrain, "LONG_DISTANCE" },
     { Line::LongDistanceTrain, "NIGHT_RAIL" },
     { Line::Metro, "SUBWAY" },
-    { Line::RailShuttle, "RAIL" },
+    { Line::RailShuttle, "TRAM" },
     { Line::RapidTransit, "SUBURBAN" },
     { Line::Shuttle, "BUS" },
     { Line::Shuttle, "COACH" },
