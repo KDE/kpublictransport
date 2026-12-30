@@ -61,7 +61,7 @@ Kirigami.Padding {
     Rectangle {
         id: lineBackground
 
-        border.color: ColorUtil.relativeContrast(lineBackground.color, Kirigami.Theme.backgroundColor) < 2.0 ? lineName.color : lineBackground.color
+        border.color: ColorUtil.relativeContrast(lineBackground.color, Kirigami.Theme.backgroundColor) < 2.0 ? lineNameLabel.color : lineBackground.color
 
         radius: Kirigami.Units.cornerRadius
         color: root.line.hasColor ? root.line.color : Kirigami.Theme.textColor
@@ -74,8 +74,8 @@ Kirigami.Padding {
 
     contentItem: Item {
         implicitWidth: transportIcon.width
-            + (lineName.visible
-                ? Kirigami.Units.smallSpacing + lineName.implicitWidth
+            + (lineNameLabel.visible
+                ? Kirigami.Units.smallSpacing + lineNameLabel.implicitWidth
                 : 0)
         implicitHeight: Kirigami.Units.iconSizes.smallMedium
 
@@ -83,7 +83,7 @@ Kirigami.Padding {
             id: transportIcon
 
             color: lineBackground.visible
-                ? lineName.color
+                ? lineNameLabel.color
                 : Kirigami.Theme.textColor
 
             isMask: true
@@ -96,14 +96,14 @@ Kirigami.Padding {
 
             anchors.verticalCenter: parent.verticalCenter
 
-            x: lineName.visible
+            x: lineNameLabel.visible
                 ? (parent.width - width - Kirigami.Units.smallSpacing
-                    - lineName.width) / 2
+                    - lineNameLabel.width) / 2
                 : (parent.width - width) / 2
         }
 
         Kirigami.Heading {
-            id: lineName
+            id: lineNameLabel
 
             color: {
                 if (root.line.hasTextColor) {
@@ -122,7 +122,7 @@ Kirigami.Padding {
             level: 4
             text: root.lineName
             visible: text.length > 0 && root.journeySectionMode === KPublicTransport.JourneySection.PublicTransport && !root.line.hasLogo &&
-                    !(root.squashToFit && lineName.contentWidth > lineName.width)
+                    !(root.squashToFit && lineNameLabel.contentWidth > lineNameLabel.width)
 
             font.weight: Font.DemiBold
             horizontalAlignment: Text.AlignHCenter
