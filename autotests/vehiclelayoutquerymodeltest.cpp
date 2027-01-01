@@ -4,6 +4,8 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#include "testhelpers.h"
+
 #include <KPublicTransport/Manager>
 #include <KPublicTransport/Stopover>
 #include <KPublicTransport/VehicleLayoutQueryModel>
@@ -20,14 +22,6 @@ using namespace KPublicTransport;
 class VehicleLayoutQueryModelTest : public QObject
 {
     Q_OBJECT
-private:
-    QByteArray readFile(const QString &fn)
-    {
-        QFile f(fn);
-        f.open(QFile::ReadOnly);
-        return f.readAll();
-    }
-
 private Q_SLOTS:
     void testCoachPositionInterpolation()
     {
@@ -38,11 +32,11 @@ private Q_SLOTS:
         model.setManager(&ptMgr);
         QSignalSpy resetSpy(&model, &QAbstractItemModel::modelReset);
 
-        const auto inVec = Vehicle::fromJson(QJsonDocument::fromJson(readFile(QStringLiteral(SOURCE_DIR "/data/hafas/rem-I-JF-sbb-ic-train-formation-bern-vehicle.json"))).object());
+        const auto inVec = Vehicle::fromJson(QJsonDocument::fromJson(Test::readFile(QStringLiteral(SOURCE_DIR "/data/hafas/rem-I-JF-sbb-ic-train-formation-bern-vehicle.json"))).object());
         QCOMPARE(inVec.sections().size(), 10);
         QVERIFY(!inVec.hasPlatformPositions());
         QVERIFY(inVec.hasPlatformSectionNames());
-        const auto inPlat = Platform::fromJson(QJsonDocument::fromJson(readFile(QStringLiteral(SOURCE_DIR "/data/hafas/rem-I-XP-sbb-platform-bern.json"))).object());
+        const auto inPlat = Platform::fromJson(QJsonDocument::fromJson(Test::readFile(QStringLiteral(SOURCE_DIR "/data/hafas/rem-I-XP-sbb-platform-bern.json"))).object());
         QVERIFY(!inPlat.sections().empty());
 
         Stopover s;

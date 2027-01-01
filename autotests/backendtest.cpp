@@ -90,7 +90,7 @@ private Q_SLOTS:
             for (const auto &b : m_ptMgr.backends()) {
                 for (const auto type : { CoverageArea::Realtime, CoverageArea::Regular, CoverageArea::Any }) {
                     const auto c = b.coverageArea(type);
-                    c.coversLocation(loc);
+                    std::ignore = c.coversLocation(loc);
                 }
             }
         }
@@ -148,15 +148,15 @@ private Q_SLOTS:
         for (auto i = 0; i < model.rowCount(); ++i) {
             const auto idx = model.index(i, 0);
             if (idx.data(BackendModel::IdentifierRole).toString() == QLatin1String("un_transitous") && !navitiaToggled) {
-                model.setData(idx, Qt::Unchecked, Qt::CheckStateRole);
-                model.setData(idx, true, BackendModel::BackendEnabledRole);
+                QVERIFY(model.setData(idx, Qt::Unchecked, Qt::CheckStateRole));
+                QVERIFY(model.setData(idx, true, BackendModel::BackendEnabledRole));
                 navitiaToggled = true;
 
                 QCOMPARE(idx.data(Qt::CheckStateRole).toInt(), Qt::Checked);
                 QCOMPARE(idx.data(BackendModel::BackendEnabledRole).toBool(), true);
             }
             if (idx.data(BackendModel::IdentifierRole).toString() == QLatin1String("de_db") && !sncfToggled) {
-                model.setData(idx, false, BackendModel::BackendEnabledRole);
+                QVERIFY(model.setData(idx, false, BackendModel::BackendEnabledRole));
                 sncfToggled = true;
 
                 QCOMPARE(idx.data(Qt::CheckStateRole).toInt(), Qt::Unchecked);
