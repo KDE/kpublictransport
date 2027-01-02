@@ -1,0 +1,12 @@
+{
+    "backends": [
+        {
+            "type": "Transitous",
+            "config": {
+                "url": "http://localhost:3000",
+                "identifierType": "transitous",
+                "backendId": "un_transitous"
+            }
+        }
+    ]
+}
