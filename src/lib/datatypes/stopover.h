@@ -156,6 +156,7 @@ public:
 
     /** Backend-specific identifiers for the trip this stopover is on. */
     [[nodiscard]] QString tripIdentifier(QAnyStringView identifierType) const;
+    Q_INVOKABLE [[nodiscard]] QString tripIdentifier(const QString &identifierType) const; // for QML
     [[nodiscard]] bool hasTripIdentifier(QAnyStringView identifierType) const;
     void setTripIdentifier(const QString &identifierType, const QString &id);
     /** Returns @c true if there is any trip identifier set at all.

@@ -29,7 +29,7 @@ struct parameter_type
 #define KPUBLICTRANSPORT_GADGET(Class) \
     Q_GADGET \
 public: \
-    Class(); \
+    Q_INVOKABLE Class(); \
     Class(Class&&) noexcept; \
     Class(const Class&); \
     ~Class(); \

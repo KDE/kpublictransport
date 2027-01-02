@@ -54,7 +54,11 @@ Manager* Contributor::manager() const
 
 void Contributor::setManager(KPublicTransport::Manager *manager)
 {
+    if (d->m_mgr == manager) {
+        return;
+    }
     d->m_mgr = manager;
+    Q_EMIT managerChanged();
 }
 
 Contributor::Status Contributor::status() const
@@ -81,6 +85,7 @@ void Contributor::setTrip(const JourneySection &trip)
 {
     reset();
     d->m_trip = trip;
+    Q_EMIT tripChanged();
 }
 
 void Contributor::updatePosition(double latitude, double longitude, const QDateTime &timestamp, double accuracy)

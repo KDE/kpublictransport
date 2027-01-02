@@ -24,9 +24,9 @@ class KPUBLICTRANSPORTCONTRIBUTE_EXPORT Contributor : public QObject
 {
     Q_OBJECT
     Q_PROPERTY(Status status READ status NOTIFY statusChanged)
-    Q_PROPERTY(KPublicTransport::JourneySection trip READ trip)
+    Q_PROPERTY(KPublicTransport::JourneySection trip READ trip WRITE setTrip NOTIFY tripChanged)
 
-    Q_PROPERTY(KPublicTransport::Manager* manager READ manager WRITE setManager)
+    Q_PROPERTY(KPublicTransport::Manager* manager READ manager WRITE setManager NOTIFY managerChanged)
 
 public:
     explicit Contributor(QObject *parent = nullptr);
@@ -65,6 +65,8 @@ public:
 
 Q_SIGNALS:
     void statusChanged();
+    void tripChanged();
+    void managerChanged();
 
 private:
     void setStatus(Status status);

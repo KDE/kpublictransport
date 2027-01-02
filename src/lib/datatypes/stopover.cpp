@@ -193,6 +193,11 @@ QString Stopover::tripIdentifier(QAnyStringView identifierType) const
     return d->tripIds.identifier(identifierType);
 }
 
+QString Stopover::tripIdentifier(const QString &identifierType) const
+{
+    return d->tripIds.identifier(identifierType);
+}
+
 bool Stopover::hasTripIdentifier(QAnyStringView identifierType) const
 {
     return d->tripIds.hasIdentifier(identifierType);
